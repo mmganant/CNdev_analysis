@@ -5,9 +5,9 @@ Manjari M-G Anant, Eli Zuercher, Maggie Lowman, Caleb Shi, Dylan Z. Faltine-Gonz
 
 ### Resources
 
-- **bioRxiv preprint:** 
+- **bioRxiv preprint:** https://www.biorxiv.org/content/10.64898/2026.09.17.751883v2
 - **Data Explorer Website:** https://mmganant.github.io/CNdev_website/
-- **Data Repository:** https://zenodo.org/records/21796565
+- **Data Repository:** https://zenodo.org/records/22100739
 
 ### Figures and Analysis Code
 
